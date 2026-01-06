@@ -1,5 +1,5 @@
 ---
-title: Дом-умница.
+title: Let's talk about static sites!
 layout: page
 excerpt: # used for page excerpts and META (will be overwritten if SEO used below)
 author: Nick
